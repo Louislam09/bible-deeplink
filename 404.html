@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berea — Cuestionario Bíblico | Santa Escritura</title>
+  <meta name="description"
+    content="Abre este cuestionario de Berea en la app Santa Escritura para participar.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Berea — Cuestionario Bíblico">
+  <meta property="og:description"
+    content="Toca el enlace para abrir el cuestionario en la app Santa Escritura.">
+  <meta property="og:image"
+    content="https://opengraph.b-cdn.net/production/images/929937f8-dbf2-4103-a4a3-7521645dd669.png?token=BDHREg9wMHT0wOW9fmEHF7DuiDvruAEeuVxgwEe7eS0&height=1024&width=1024&expires=33279105428">
+
+  <link rel="icon" href="/bible-deeplink/assets/images/icon.png" type="image/png">
+  <link rel="stylesheet" href="/bible-deeplink/style.css">
+  <script src="/bible-deeplink/main.js" defer></script>
+  <style>
+    .berea-code-box {
+      display: none;
+      margin: 16px 0;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .berea-code-label {
+      font-size: 0.85rem;
+      opacity: 0.8;
+      margin: 0 0 6px 0;
+    }
+    .berea-code-value {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      margin: 0 0 10px 0;
+      user-select: all;
+    }
+    .copy-code-btn {
+      background: transparent;
+      border: 1px solid currentColor;
+      color: inherit;
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <img src="/bible-deeplink/assets/images/icon.png" alt="Santa Escritura Logo" class="logo">
+    <h1>Santa Escritura — Berea</h1>
+    <p>Abre este cuestionario directamente en la app.</p>
+
+    <div class="berea-code-box" id="berea-code-box">
+      <p class="berea-code-label">Código del cuestionario</p>
+      <p class="berea-code-value" id="berea-code-value"></p>
+      <button type="button" class="copy-code-btn" id="copy-berea-code">Copiar código</button>
+    </div>
+
+    <button class="button" id="open-app">Abrir en la App</button>
+    <a href="https://play.google.com/store/apps/details?id=com.louislam09.bible" class="download-link">Descargar la App</a>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <h2>¡Parece que no tienes la app instalada!</h2>
+      <p>Descárgala desde la Play Store e ingresa el código en Berea → «Unirme con código».</p>
+      <p id="modal-berea-code" style="display:none;font-weight:700;margin:8px 0;"></p>
+      <a href="https://play.google.com/store/apps/details?id=com.louislam09.bible">
+        <button>Descargar App</button>
+      </a>
+    </div>
+  </div>
+</body>
+
+</html>
